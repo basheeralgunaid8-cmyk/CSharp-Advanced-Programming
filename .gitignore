@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE settings
+.idea/
+
+# Test results
+TestResults/
