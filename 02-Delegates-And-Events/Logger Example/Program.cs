@@ -1,20 +1,13 @@
 ﻿using System;
 using static Logger;
-
 public class Logger
 {
     public  delegate string logger(string message);
     public delegate void logger2(string message);
     private logger _logger;
-    Logger(logger _logger)
-    {
-        this._logger = _logger;
-
-    }
-
     public static string  LogToConsole(string message)
     {
-        //Console.WriteLine($"Log to console: {message}");
+      
         return message;
     }
 
@@ -43,3 +36,22 @@ public class Program
         logger3("This is a log message to database.");
     }
 }
+
+//Execution flow
+//1. Create delegate
+
+
+//   new logger(LogToConsole)
+//   A delegate instance references LogToConsole.
+//2. Invoke delegate
+
+//   logger1("Hello")
+//   The runtime invokes the delegate's Invoke method.
+//3. Execute referenced method
+
+//   LogToConsole("Hello")
+//   The actual method executes.
+//4. Produce output
+   
+//   Log to console: Hello
+//   The method writes to the console.

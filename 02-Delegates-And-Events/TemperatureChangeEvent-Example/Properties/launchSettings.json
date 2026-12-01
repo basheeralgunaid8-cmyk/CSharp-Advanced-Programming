@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TemperatureChangeEvent ExampleWithEventArgs": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

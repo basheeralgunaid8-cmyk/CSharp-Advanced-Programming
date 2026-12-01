@@ -9,6 +9,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewsPublisherSubscriberExam
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewsPublisherSubscriberExampleWithEventArgsAndObject", "..\NewsPublisherSubscriberExampleWithEventArgsAndObject\NewsPublisherSubscriberExampleWithEventArgsAndObject.csproj", "{D0D729C4-8687-418A-AB4E-565EDE643761}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "New Order Event Example", "..\New Order Event Example\New Order Event Example.csproj", "{BF921CA1-F394-7C9F-5AE2-0A5626D66F0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank Account Notification System", "..\Bank Account Notification System\Bank Account Notification System.csproj", "{DA741F60-6520-4C27-ABD6-5AF4E8760360}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logger Example", "..\Logger Example\Logger Example.csproj", "{208B5D66-F355-4E1C-8A5E-2185662483E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delegate Chains (Multicast) & Generic Delegates", "..\Delegate Chains (Multicast) & Generic Delegates\Delegate Chains (Multicast) & Generic Delegates.csproj", "{B108ABCB-01C4-46E1-BD9E-D7A3F2A72761}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +35,22 @@ Global
 		{D0D729C4-8687-418A-AB4E-565EDE643761}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D0D729C4-8687-418A-AB4E-565EDE643761}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D0D729C4-8687-418A-AB4E-565EDE643761}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF921CA1-F394-7C9F-5AE2-0A5626D66F0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF921CA1-F394-7C9F-5AE2-0A5626D66F0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF921CA1-F394-7C9F-5AE2-0A5626D66F0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF921CA1-F394-7C9F-5AE2-0A5626D66F0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA741F60-6520-4C27-ABD6-5AF4E8760360}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA741F60-6520-4C27-ABD6-5AF4E8760360}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA741F60-6520-4C27-ABD6-5AF4E8760360}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA741F60-6520-4C27-ABD6-5AF4E8760360}.Release|Any CPU.Build.0 = Release|Any CPU
+		{208B5D66-F355-4E1C-8A5E-2185662483E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{208B5D66-F355-4E1C-8A5E-2185662483E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{208B5D66-F355-4E1C-8A5E-2185662483E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{208B5D66-F355-4E1C-8A5E-2185662483E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B108ABCB-01C4-46E1-BD9E-D7A3F2A72761}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B108ABCB-01C4-46E1-BD9E-D7A3F2A72761}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B108ABCB-01C4-46E1-BD9E-D7A3F2A72761}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B108ABCB-01C4-46E1-BD9E-D7A3F2A72761}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
